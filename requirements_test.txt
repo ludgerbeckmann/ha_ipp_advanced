@@ -1,8 +1,6 @@
-# pytest-homeassistant-custom-component bringt eine zu sich selbst passende,
-# getestete Kombination aus pytest/pytest-asyncio/homeassistant und deren
-# Transitiv-Abhängigkeiten (u.a. hass-nabucasa, acme, josepy) mit. Diese hier
-# zusätzlich einzeln zu pinnen hat dazu geführt, dass pip für die
-# Transitiv-Abhängigkeiten die jeweils neuesten, teils inkompatiblen
-# Versionen aufgelöst hat.
-pytest-homeassistant-custom-component
+# pytest-homeassistant ist das offizielle Testpaket von Home Assistant und
+# bringt pytest, pytest-asyncio und homeassistant in passenden Versionen mit.
+# Das Extra "bluetooth" pinnt habluetooth & Co. auf die zum Release passenden
+# Versionen - ohne diese Pins lösen sich neuere, inkompatible Versionen auf.
+pytest-homeassistant[bluetooth]
 aioipp==0.19.3
